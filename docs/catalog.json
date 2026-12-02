@@ -210,6 +210,27 @@
       "repo_archived": false
     },
     {
+      "name": "XShots",
+      "category": "Images and Diagrams",
+      "repository": null,
+      "url": "https://selfark.com/xshots/",
+      "description": "Create, edit and batch-export app-store screenshot sets as local PNG or JPEG files after setup and activation; proprietary software.",
+      "description_zh": "完成安装和授权后，在本机创建、编辑并批量导出应用商店截图组为 PNG 或 JPEG 文件；软件为闭源。",
+      "platforms": "macOS",
+      "condition": "Prepare assets",
+      "condition_zh": "发行方确认：首次下载、准备所需资源并取得有效授权后，可离线创建项目、编辑并导出 PNG/JPEG。macOS 14+；三天完整试用后，US$0.99 非续订七天通行证或 US$19.99 终身版，地区价格不同。安装、购买或恢复需先处理；试用或通行证到期后不包含截图编辑/导出。自动翻译与第三方 MCP/AI 客户端不在本条离线声明内。",
+      "sources": [
+        "https://selfark.com/xshots/",
+        "https://selfark.com/xshots/press",
+        "https://selfark.com/xshots/support",
+        "https://selfark.com/xshots/privacy",
+        "https://apps.apple.com/us/app/xshots-app-screenshot-maker/id6789394140"
+      ],
+      "reviewed_on": "2026-12-02",
+      "review_level": "Documentation reviewed plus product-owner confirmation of offline create/edit/export; not runtime-tested in this session",
+      "repo_archived": null
+    },
+    {
       "name": "Audacity",
       "category": "Audio and Video",
       "repository": "audacity/audacity",
