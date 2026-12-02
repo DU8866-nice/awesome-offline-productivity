@@ -17,6 +17,7 @@ The application source repositories listed below were not archived at review tim
 | draw.io Desktop | Local files: 使用桌面版和本地文件；更新检查可能联网。 | [Source 1](https://github.com/jgraph/drawio-desktop/blob/dev/README.md) |
 | GIMP | Local files: 核心图像编辑基于本地文件；第三方插件另行评估。 | [Source 1](https://github.com/GNOME/gimp/blob/master/README) · [Source 2](https://www.gimp.org/) |
 | Krita | Local files: 画笔和素材若未内置，需要提前准备。 | [Source 1](https://github.com/KDE/krita/blob/master/README.md) |
+| XShots | Prepare assets: 2026-12-02 documentation review plus publisher confirmation, not a runtime test. After installation, required resource downloads and valid access, project creation, editing and PNG/JPEG batch export work offline; macOS 14+. Trial/pass expiry, purchases/restoration, automatic translation and third-party MCP clients have separate requirements. | [Product and pricing](https://selfark.com/xshots/) · [Product facts](https://selfark.com/xshots/press) · [Export and access](https://selfark.com/xshots/support) · [Local storage and Apple services](https://selfark.com/xshots/privacy) · [Availability and maintenance](https://apps.apple.com/us/app/xshots-app-screenshot-maker/id6789394140) |
 | Audacity | Local files: 本条指本地录制和编辑，不包括云服务。 | [Source 1](https://github.com/audacity/audacity/blob/master/README.md) |
 | HandBrake | Local files: 处理已存储在本机的视频；不是在线视频下载工具。 | [Source 1](https://github.com/HandBrake/HandBrake/blob/master/README.markdown) |
 | Shotcut | Local files: 媒体和所用素材需已保存在本地。 | [Source 1](https://github.com/mltframework/shotcut/blob/master/README.md) |
@@ -38,6 +39,16 @@ The application source repositories listed below were not archived at review tim
 The entry covers the free core workflow of creating, editing, organizing and searching local notes and keeping password records. Install the desktop app through the official Mac App Store or Microsoft Store before disconnecting. This review did not install or run the app, disconnect a network, test recovery or inspect network traffic. Official documentation, rather than a runtime test, supports the offline statement.
 
 LocArk is proprietary and no public application source repository was supplied, so its catalog repository and archived-status fields are `null`. The native workspace is not an interchangeable plain-text Markdown vault: new workspace content uses an app-managed encrypted format. Readable ZIP export is a separate portability operation, not a substitute for the complete native workspace backup. Paid kanban and mind-map creation are outside this entry's offline task; the free core is distinguished from optional annual or lifetime Pro.
+
+### XShots source review — 2 December 2026
+
+XShots adds a macOS workflow for designing a complete app-store screenshot sequence, keeping localized copy with the project and batch-exporting PNG/JPEG files. It is distinct from a general image editor or screenshot capture utility.
+
+**Evidence boundary:** the official pages document local projects and rendering, export, StoreKit access and macOS 14+. The product owner separately confirmed to the authorised SELFARK LTD representative preparing this contribution that, after the first download, any required resources and valid authorization, project creation, editing and screenshot export can run without internet. This is an attributed publisher statement, not an independently observed offline test or a claim that every feature is offline. No application was installed or run for this contribution.
+
+Download and establish valid access before disconnecting. The one-time three-day trial is followed by a US$0.99 non-renewing seven-day pass or US$19.99 Pro Lifetime; regional prices vary. An expired trial/pass does not retain editing or screenshot export. Automatic translation and third-party MCP/AI clients are outside this offline task. XShots is proprietary; public source and repository archived status are `null`. Apple metadata lists version 1.1.1, updated 12 November 2026.
+
+This original addition was prepared with AI assistance by Zac Lee, an authorised representative of SELFARK LTD, and is offered under the repository's CC0 dedication. No endorsement by the maintainer is implied.
 
 ## Review limits
 - Platform names describe supported desktop families, not every OS version or CPU architecture. Check the official download page for your machine.

@@ -17,7 +17,7 @@
   <a href="docs/source-review.md">资料核查记录</a>
 </p>
 
-这里整理了 **8 个分类、26 个应用**，以及扫描件转可搜索 PDF、本地音频转写和外接硬盘备份的使用流程。先找到要完成的任务，再查看工具支持的系统和使用前需要准备的内容。
+这里整理了 **8 个分类、27 个应用**，以及扫描件转可搜索 PDF、本地音频转写和外接硬盘备份的使用流程。先找到要完成的任务，再查看工具支持的系统和使用前需要准备的内容。
 
 本清单所说的“离线”，是指安装并完成必要下载后，条目描述的任务可不依赖互联网进行。模型、OCR 语言包和词典需要提前准备；LocalSend 仍需要本地网络。选择工具前可先阅读[离线条件说明](docs/offline-guide.md)。
 
@@ -72,6 +72,7 @@
 - [draw.io Desktop](https://github.com/jgraph/drawio-desktop) - 使用独立桌面版绘制流程图和示意图，并保存为本地文件。 `Windows, macOS, Linux`。
 - [GIMP](https://www.gimp.org/) - 使用图层、选区等工具在本地编辑与修饰图片。 `Windows, macOS, Linux`。
 - [Krita](https://krita.org/) - 使用本地工程文件和可配置画笔进行数字绘画与插画创作。 `Windows, macOS, Linux`。
+- [XShots](https://selfark.com/xshots/) - 完成安装和授权后，在本机创建、编辑并批量导出应用商店截图组为 PNG 或 JPEG 文件；软件为闭源。 `macOS`。
 
 <a id="audio-and-video"></a>
 

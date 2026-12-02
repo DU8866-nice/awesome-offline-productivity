@@ -17,7 +17,7 @@
   <a href="docs/source-review.md">Source review</a>
 </p>
 
-A practical directory of **26 applications across 8 categories**, with guides for searchable PDFs, local transcription and backups. Start with the task you need to finish, then check the platform and setup requirements for the tool you choose.
+A practical directory of **27 applications across 8 categories**, with guides for searchable PDFs, local transcription and backups. Start with the task you need to finish, then check the platform and setup requirements for the tool you choose.
 
 The listed tasks work without an internet connection after installation and necessary downloads. Models, OCR languages and dictionaries need preparation; LocalSend needs a local network. See [what counts as offline](docs/offline-guide.md) before choosing a tool.
 
@@ -64,6 +64,7 @@ These walkthroughs explain what to prepare and how to check the result. For indi
 - [draw.io Desktop](https://github.com/jgraph/drawio-desktop) - Flowcharts and diagrams saved as local files in the standalone desktop application. `Windows, macOS, Linux`.
 - [GIMP](https://www.gimp.org/) - Edit and retouch local images with layers, selections and reusable editing tools. `Windows, macOS, Linux`.
 - [Krita](https://krita.org/) - Digital painting and illustration with local project files and configurable brushes. `Windows, macOS, Linux`.
+- [XShots](https://selfark.com/xshots/) - Create, edit and batch-export app-store screenshot sets as local PNG or JPEG files after setup and activation; proprietary software. `macOS`.
 
 ## Audio and Video
 
