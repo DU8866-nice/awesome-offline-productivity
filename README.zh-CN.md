@@ -87,6 +87,7 @@
 
 - [Jan](https://jan.ai/) - 使用已下载的语言模型进行桌面对话；需选择本地模型而非云端服务。 `Windows, macOS, Linux`。
 - [Ollama](https://ollama.com/) - 在本机运行已下载的语言模型；云端模型和网页搜索需要联网。 `Windows, macOS, Linux`。
+- [Plainsay](https://plainsay.app/) - 适用于 Apple silicon Mac 的原生 Swift/AppKit 菜单栏语音输入工具，下载 WhisperKit 或 FluidAudio Parakeet 模型后可离线转写；可选云端模式需要联网。 `macOS`。
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - 下载模型权重后，使用设备端语音识别转写本地音频。 `Windows, macOS, Linux`。
 
 <a id="search-and-automation"></a>

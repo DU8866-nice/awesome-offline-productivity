@@ -75,6 +75,7 @@ These walkthroughs explain what to prepare and how to check the result. For indi
 
 - [Jan](https://jan.ai/) - Desktop chat with downloaded language models; select a local model instead of a cloud provider. `Windows, macOS, Linux`.
 - [Ollama](https://ollama.com/) - Run downloaded language models on your machine; cloud models and web search require internet access. `Windows, macOS, Linux`.
+- [Plainsay](https://plainsay.app/) - Native Swift/AppKit menu bar dictation for Apple silicon Macs using downloaded WhisperKit or FluidAudio Parakeet models; optional Cloud mode requires internet access. `macOS`.
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - Transcribe local audio with on-device speech recognition after downloading model weights. `Windows, macOS, Linux`.
 
 ## Search and Automation
