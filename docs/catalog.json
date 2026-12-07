@@ -296,6 +296,24 @@
       "repo_archived": false
     },
     {
+      "name": "Plainsay",
+      "category": "Local AI and Transcription",
+      "repository": "conrader/plainsay",
+      "url": "https://plainsay.app/",
+      "description": "Native Swift/AppKit menu bar dictation for Apple silicon Macs using downloaded WhisperKit or FluidAudio Parakeet models; optional Cloud mode requires internet access.",
+      "description_zh": "适用于 Apple silicon Mac 的原生 Swift/AppKit 菜单栏语音输入工具，下载 WhisperKit 或 FluidAudio Parakeet 模型后可离线转写；可选云端模式需要联网。",
+      "platforms": "macOS",
+      "condition": "Prepare assets",
+      "condition_zh": "需先下载 WhisperKit 或 FluidAudio Parakeet 本地模型；可选 Cloud 模式需要联网。",
+      "sources": [
+        "https://github.com/conrader/plainsay/blob/main/README.md",
+        "https://plainsay.app/"
+      ],
+      "reviewed_on": "2026-12-07",
+      "review_level": "Documentation reviewed; not runtime-tested in this session",
+      "repo_archived": false
+    },
+    {
       "name": "whisper.cpp",
       "category": "Local AI and Transcription",
       "repository": "ggml-org/whisper.cpp",
