@@ -22,6 +22,7 @@ The application source repositories listed below were not archived at review tim
 | Shotcut | Local files: 媒体和所用素材需已保存在本地。 | [Source 1](https://github.com/mltframework/shotcut/blob/master/README.md) |
 | Jan | Prepare assets: 提前下载适合硬件的模型，离线时不使用云端 API。 | [Source 1](https://github.com/janhq/jan/blob/main/README.md) |
 | Ollama | Prepare assets: 先下载本地模型；官方 FAQ 提供关闭云功能的方法。 | [Source 1](https://github.com/ollama/ollama/blob/main/README.md) · [Source 2](https://docs.ollama.com/faq) |
+| Orkas | Prepare assets: 2026-12-12 documentation review. Build from source and download a model before going offline. Use a compatible local endpoint for text summarization in project chat. Packaged-app sign-in, cloud models, web search and network connectors are outside the offline task. | [Official FAQ](https://github.com/Orkas-AI/Orkas#faq) |
 | whisper.cpp | Prepare assets: 需先准备模型、程序和音频格式转换工具。 | [Source 1](https://github.com/ggml-org/whisper.cpp/blob/master/README.md) |
 | Espanso | Local files: 本地文本展开可离线；外部脚本或扩展包可能需要联网。 | [Source 1](https://github.com/espanso/espanso/blob/dev/README.md) |
 | Flow Launcher | Local files: 离线范围仅包括本地应用、文件和系统功能。 | [Source 1](https://github.com/Flow-Launcher/Flow.Launcher/blob/dev/README.md) |
