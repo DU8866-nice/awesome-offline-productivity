@@ -296,6 +296,23 @@
       "repo_archived": false
     },
     {
+      "name": "Orkas",
+      "category": "Local AI and Transcription",
+      "repository": "Orkas-AI/Orkas",
+      "url": "https://github.com/Orkas-AI/Orkas",
+      "description": "Summarize text in a project chat using the source build and a downloaded model served locally; packaged builds require sign-in.",
+      "description_zh": "使用源码构建版及已下载、在本机运行的模型，在项目对话中总结文本；安装包需要登录。",
+      "platforms": "Windows, macOS",
+      "condition": "Prepare assets",
+      "condition_zh": "联网时先完成源码构建并下载模型。离线任务使用本机的兼容模型端点，安装包登录、云端模型、网页搜索和外部连接器均不属于此流程。",
+      "sources": [
+        "https://github.com/Orkas-AI/Orkas#faq"
+      ],
+      "reviewed_on": "2026-12-12",
+      "review_level": "Documentation reviewed; not runtime-tested in this session",
+      "repo_archived": false
+    },
+    {
       "name": "whisper.cpp",
       "category": "Local AI and Transcription",
       "repository": "ggml-org/whisper.cpp",

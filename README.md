@@ -17,7 +17,7 @@
   <a href="docs/source-review.md">Source review</a>
 </p>
 
-A practical directory of **26 applications across 8 categories**, with guides for searchable PDFs, local transcription and backups. Start with the task you need to finish, then check the platform and setup requirements for the tool you choose.
+A practical directory of **27 applications across 8 categories**, with guides for searchable PDFs, local transcription and backups. Start with the task you need to finish, then check the platform and setup requirements for the tool you choose.
 
 The listed tasks work without an internet connection after installation and necessary downloads. Models, OCR languages and dictionaries need preparation; LocalSend needs a local network. See [what counts as offline](docs/offline-guide.md) before choosing a tool.
 
@@ -75,6 +75,7 @@ These walkthroughs explain what to prepare and how to check the result. For indi
 
 - [Jan](https://jan.ai/) - Desktop chat with downloaded language models; select a local model instead of a cloud provider. `Windows, macOS, Linux`.
 - [Ollama](https://ollama.com/) - Run downloaded language models on your machine; cloud models and web search require internet access. `Windows, macOS, Linux`.
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Summarize text in a project chat using the source build and a downloaded model served locally; packaged builds require sign-in. `Windows, macOS`.
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - Transcribe local audio with on-device speech recognition after downloading model weights. `Windows, macOS, Linux`.
 
 ## Search and Automation

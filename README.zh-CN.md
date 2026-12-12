@@ -17,7 +17,7 @@
   <a href="docs/source-review.md">资料核查记录</a>
 </p>
 
-这里整理了 **8 个分类、26 个应用**，以及扫描件转可搜索 PDF、本地音频转写和外接硬盘备份的使用流程。先找到要完成的任务，再查看工具支持的系统和使用前需要准备的内容。
+这里整理了 **8 个分类、27 个应用**，以及扫描件转可搜索 PDF、本地音频转写和外接硬盘备份的使用流程。先找到要完成的任务，再查看工具支持的系统和使用前需要准备的内容。
 
 本清单所说的“离线”，是指安装并完成必要下载后，条目描述的任务可不依赖互联网进行。模型、OCR 语言包和词典需要提前准备；LocalSend 仍需要本地网络。选择工具前可先阅读[离线条件说明](docs/offline-guide.md)。
 
@@ -87,6 +87,7 @@
 
 - [Jan](https://jan.ai/) - 使用已下载的语言模型进行桌面对话；需选择本地模型而非云端服务。 `Windows, macOS, Linux`。
 - [Ollama](https://ollama.com/) - 在本机运行已下载的语言模型；云端模型和网页搜索需要联网。 `Windows, macOS, Linux`。
+- [Orkas](https://github.com/Orkas-AI/Orkas) - 使用源码构建版及已下载、在本机运行的模型，在项目对话中总结文本；安装包需要登录。 `Windows, macOS`。
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - 下载模型权重后，使用设备端语音识别转写本地音频。 `Windows, macOS, Linux`。
 
 <a id="search-and-automation"></a>
