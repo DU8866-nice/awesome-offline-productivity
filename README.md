@@ -51,6 +51,7 @@ These walkthroughs explain what to prepare and how to check the result. For indi
 - [Koru](https://github.com/koruworks/mono) - Notes, documents and files kept in a local database on the device and usable offline, with optional peer-to-peer sync between devices. `Windows, macOS, Linux`.
 - [LocArk](https://locark.com/) - Markdown notes and password records in a local workspace, with offline core features and optional third-party folder sync; proprietary software. `Windows, macOS`.
 - [Obsidian](https://obsidian.md/) - Markdown notes stored in local folders, with backlinks and optional sync; proprietary software. `Windows, macOS, Linux`.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Zettlr](https://www.zettlr.com/) - Markdown writing and research notes stored on your computer, with citation integration. `Windows, macOS, Linux`.
 
 ## Documents and PDFs
