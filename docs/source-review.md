@@ -6,6 +6,7 @@ The application source repositories listed below were not archived at review tim
 
 | Resource | Offline condition | Primary evidence |
 | --- | --- | --- |
+| Folia for Mac | Local files: edit a Markdown file in its folder and float it above another app after setup. | [Offline editing](https://www.foliapad.com/features) · [Requirements and trial](https://www.foliapad.com/changelog) · [Network use](https://www.foliapad.com/privacy) |
 | Joplin | Optional sync: 普通本地笔记不需要云同步。 | [Source 1](https://github.com/laurent22/joplin/blob/dev/README.md) |
 | Koru | Optional sync: 笔记保存在本机数据库中，读写可离线；设备间点对点同步、可选的 Koru Cloud 登录和更新需要联网。Windows、macOS 和 Linux 均有正式版（Linux 自 0.1.4 起）。 | [Source 1](https://github.com/koruworks/mono/blob/main/README.md) · [Source 2](https://github.com/koruworks/mono/blob/main/releases/0.1.4.toml) |
 | LocArk | Local files: 2026-11-26 documentation review only. Core local notes and password records work offline after official store installation. Workspace data is app-managed; new workspaces use encryption and legacy plaintext workspaces remain supported. Pro verification, purchases, remote note images and optional third-party folder sync may need internet. | [Offline notes](https://locark.com/encrypted-notes/) · [Product facts](https://locark.com/press/) · [Network boundaries](https://locark.com/privacy/) · [Storage and export](https://locark.com/locark-workspace-setup-guide/) · [Free/Pro scope](https://locark.com/pricing/) · [Current maintenance](https://locark.com/changelog/) |
@@ -32,6 +33,10 @@ The application source repositories listed below were not archived at review tim
 | calibre | Local files: 离线使用本地书库；联网抓取元数据不属于离线功能。 | [Source 1](https://github.com/kovidgoyal/calibre/blob/master/README.md) |
 | GoldenDict-ng | Prepare assets: 需要自行提供兼容词典；在线词典功能不属于离线范围。 | [Source 1](https://github.com/xiaoyifang/goldendict-ng/blob/staged/README.md) · [Source 2](https://xiaoyifang.github.io/goldendict-ng/) |
 | Zotero | Optional sync: 阅读、整理已保存的资料可离线；自动抓取元数据需要联网。 | [Source 1](https://github.com/zotero/zotero/blob/main/README.md) · [Source 2](https://www.zotero.org/support/quick_start_guide) |
+
+### Folia for Mac documentation review — 30 December 2026
+
+Folia 0.9 requires Apple silicon and macOS 14 or later. Download the app and set up the trial or license before disconnecting. Editing local Markdown files needs no AI agent or model download. After the three-day trial, editing requires a license. Trial and license checks, updates, usage analytics and optional cloud agents are outside the offline task. This was a documentation review, not a runtime or network test. The public repository distributes releases, not application source.
 
 ### LocArk documentation review — 26 November 2026
 

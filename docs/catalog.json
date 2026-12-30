@@ -12,6 +12,25 @@
   ],
   "items": [
     {
+      "name": "Folia for Mac",
+      "category": "Notes and Knowledge",
+      "repository": null,
+      "url": "https://www.foliapad.com/",
+      "description": "Edit local Markdown files offline and keep a note above other apps; proprietary software for Apple silicon.",
+      "description_zh": "离线编辑本地 Markdown 文件，可将一篇笔记置顶显示在其他应用上方；闭源软件，仅支持搭载 Apple 芯片的 Mac。",
+      "platforms": "macOS",
+      "condition": "Local files",
+      "condition_zh": "需安装在搭载 Apple 芯片且运行 macOS 14 或更高版本的 Mac 上。试用期为 3 天，之后需购买许可才能继续编辑。可离线编辑本地文件；试用与许可、更新、使用统计及可选的云端 AI 对话可能需要联网。",
+      "sources": [
+        "https://www.foliapad.com/features",
+        "https://www.foliapad.com/changelog",
+        "https://www.foliapad.com/privacy"
+      ],
+      "reviewed_on": "2026-12-30",
+      "review_level": "Documentation reviewed; not runtime-tested in this session",
+      "repo_archived": null
+    },
+    {
       "name": "Joplin",
       "category": "Notes and Knowledge",
       "repository": "laurent22/joplin",
