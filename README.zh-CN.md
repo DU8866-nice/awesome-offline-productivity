@@ -17,7 +17,7 @@
   <a href="docs/source-review.md">资料核查记录</a>
 </p>
 
-这里整理了 **8 个分类、26 个应用**，以及扫描件转可搜索 PDF、本地音频转写和外接硬盘备份的使用流程。先找到要完成的任务，再查看工具支持的系统和使用前需要准备的内容。
+这里整理了 **8 个分类、27 个应用**，以及扫描件转可搜索 PDF、本地音频转写和外接硬盘备份的使用流程。先找到要完成的任务，再查看工具支持的系统和使用前需要准备的内容。
 
 本清单所说的“离线”，是指安装并完成必要下载后，条目描述的任务可不依赖互联网进行。模型、OCR 语言包和词典需要提前准备；LocalSend 仍需要本地网络。选择工具前可先阅读[离线条件说明](docs/offline-guide.md)。
 
@@ -51,6 +51,7 @@
 
 ## 笔记与知识管理
 
+- [Folia for Mac](https://www.foliapad.com/) - 离线编辑本地 Markdown 文件，可将一篇笔记置顶显示在其他应用上方；闭源软件，仅支持搭载 Apple 芯片的 Mac。 `macOS`。
 - [Joplin](https://joplinapp.org/) - 本地笔记本和待办清单，支持离线搜索，同步功能可选。 `Windows, macOS, Linux`。
 - [Koru](https://github.com/koruworks/mono) - 将笔记、文档和文件保存在本机的本地数据库中，可离线使用，设备间点对点同步可选。 `Windows, macOS, Linux`。
 - [LocArk](https://locark.com/) - 在本地工作区中管理 Markdown 笔记和密码记录，核心功能可离线，第三方文件夹同步可选；软件为闭源。 `Windows, macOS`。
